@@ -57,3 +57,7 @@ flowchart TD
 
 ### 学习感悟
 就像信息论之⽗⾹农的公式 $H = -\sum_{i=1}^{n} p_i \log_2 p_i$ 告诉我们的——信息量取决于不确定性。学习就是不断减少未知的过程。
+
+## 本周新学的技能
+- Git 版本控制基础
+- git init / add / commit / log / diff
